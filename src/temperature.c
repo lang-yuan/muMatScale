@@ -299,7 +299,7 @@ static double
 totalNonMoldVolume_int(
     )
 {
-    return (bp->gdimx * bp->gdimy * bp->gdimz) * pow(bp->cellSize, 3);
+    return ((double)bp->gdimx * bp->gdimy * bp->gdimz) * pow(bp->cellSize, 3);
 }
 
 
