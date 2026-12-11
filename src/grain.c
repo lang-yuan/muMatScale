@@ -323,7 +323,7 @@ nucleate_grain(
     grain->rotang[1] = nuc->gy;
     grain->rotang[2] = nuc->gz;
 
-    grain->rotmat[0][0] = c2 * c0 - s2 * s1 * s0;
+    grain->rotmat[0][0] = c2 * c0 - c1 * s1 * s0;
     grain->rotmat[1][0] = c2 * s0 + s2 * c1 * c0;
     grain->rotmat[2][0] = s2 * s1;
 
