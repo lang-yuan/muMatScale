@@ -277,6 +277,12 @@ doiteration(
 #endif
         }
 
+        if(bp->tip_curv == 1)
+		{
+			sb_curvature(lsp, NULL);
+			profile(CALC_CURVATURE);
+		}
+
         // Uses No Halo: ce
         // Uses w/ Halo: cl, fs, mold
         // Produces: ce, oce
